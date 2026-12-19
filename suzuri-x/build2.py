@@ -1,8 +1,8 @@
 import json
 P=json.load(open('posts.json'))
 times=[f"{9+i//2:02d}:{'00' if i%2==0 else '30'}" for i in range(30)]
-NAME="art510335 🧸💗 pink kuMa"
-BIO="🧸💗ピンクのくま kuMa と、カラフルでかわいいグッズのお店🌈 Pink bear kuMa & colorful kawaii goods from Tokyo ✨ #kawaii"
+NAME="art510335 🧸💗 kuMa"
+BIO="🧸💗クレヨンのくま kuMa と、カラフルでかわいいグッズのお店🌈 Crayon bear kuMa & colorful kawaii goods from Tokyo ✨ #kawaii"
 SITE="https://suzuri.jp/tomoz0927"
 print(len(NAME),len(BIO))
 prof=f"""x.comのプロフィールを次のとおりに変えて。文字は一字も変えないで。終わったらプロフィール画面を開いて、反映されたか報告して。
@@ -27,7 +27,7 @@ sched="\n".join(lines)
 open('paste_1_delete.txt','w').write(dele)
 open('paste_2_profile.txt','w').write(prof)
 open('paste_3_schedule_1220.txt','w').write(sched)
-md=["# SUZURI宣伝 ピンクのくま kuMa（30言語）","","商品：art335 kuMa パジャマ.com（スタンダードTシャツ、トロピカルピンク）","URL："+P[0]['text'].split('\n')[1],"","| # | 時刻 | 言語 | Xの文字数 |","|---|---|---|---|"]
+md=["# SUZURI宣伝 くまの kuMa（ピンクのTシャツ、30言語）","","商品：art335 kuMa パジャマ.com（スタンダードTシャツ、トロピカルピンク）","URL："+P[0]['text'].split('\n')[1],"","| # | 時刻 | 言語 | Xの文字数 |","|---|---|---|---|"]
 for p,t in zip(P,times): md.append(f"| {p['n']} | 12/20 {t} | {p['lang']} | {p['weight']}/280 |")
 md.append("")
 for p in P: md+= [f"## {p['n']} {p['lang']}","```",p['text'],"```",""]
